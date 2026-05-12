@@ -19,9 +19,9 @@ This repository serves as my **Educational & Experimental Hub**. As a **Computer
 ### 🚀 Featured Engineering Projects
 
 #### 📊 [Personal Expense Tracker](https://github.com/amr299-ua/personal-expenses-tracker)
-A full-stack application focused on financial data management and deployment workflows.
-*   **Tech Stack:** Laravel + Docker.
-*   **Engineering Focus:** CI/CD pipelines, containerization, and RESTful API design.
+A Python-based application developed to streamline personal financial tracking and data management.
+*   **Tech Stack:** Python.
+*   **Engineering Focus:** Logic implementation, data persistence, and modular code structure to enhance maintainability and scalability.
 
 ---
 
