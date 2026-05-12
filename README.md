@@ -40,4 +40,4 @@ A Python-based application developed to streamline personal financial tracking a
 
 ### 📫 Connect with me
 *   **LinkedIn:** /in/adrián-march-ramón
-*   **Portfolio:** (currently in developement)
+*   **Portfolio:** (currently in development)
